@@ -2,4 +2,5 @@
 
 install with 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/CurtisARP/server-dotfiles/main/bootstrap.sh | sh
+curl -fsSL https://raw.githubusercontent.com/CurtisARP/server-dotfiles/refs/heads/master/bootstrap.sh | sh
+```
